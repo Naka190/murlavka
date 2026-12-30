@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798432376|8073079';
+const CACHE_VERSION = '1798647834|8744384';
 /** @type {string} */
 const CACHE_PREFIX = 'Мурлавка-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
